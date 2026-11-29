@@ -1,0 +1,18 @@
+{
+  "name": "AHMAD-MD Bot",
+  "description": "SESSION ID GENERATOR FOR WHATSAPP BOTS",
+  "logo": "https://i.postimg.cc/65n8yzcp/rizo-md.jpg",
+  "repository": "https://github.com/rizolegend5-art/RIZO-MINI-BOT",
+  "keywords": ["@AHMAD-MD"],
+  "success_url": "/", 
+  "buildpacks": [
+    { "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest" }
+  ],
+  "env": {      
+    "MESSAGE": {
+      "description": "Msg Attached With Session ID",
+      "value": "AHMAD Mini Bot",
+      "required": false 
+    }
+  }
+}
